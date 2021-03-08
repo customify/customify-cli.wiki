@@ -4,6 +4,6 @@
 
 **Getting started**
 
-**Doc backend **
+**Doc backend**
 
 **Resources**
